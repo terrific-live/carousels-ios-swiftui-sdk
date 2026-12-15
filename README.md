@@ -20,6 +20,7 @@
 | [Privacy & Data Collection](Documentation/PRIVACY.md) | Privacy manifest, App Store labels, data collection |
 | [GDPR Compliance](Documentation/GDPR.md) | Consent integration, user rights, data processing |
 | [Performance Impact](Documentation/PERFORMANCE.md) | Memory, network, battery usage and optimization |
+| [Branch, Commit & PR Naming](Documentation/COMMIT_CONVENTION.md) | `RD-1234 type: summary` convention and the required `Jira issue` check |
 
 ---
 
